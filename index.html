@@ -3,130 +3,58 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Trail &amp; Peak — Hiking Adventures</title>
+  <title>Mr. Bear — Hiking Adventures</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <header>
     <nav class="nav">
-      <a href="index.html" class="logo">Trail <span>&amp;</span> Peak</a>
-      <ul class="nav-links">
+      <a href="index.html" class="logo"><svg width="48" height="32" viewBox="0 0 60 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M2 34 19 11 25 19 34 4 57 34ZM15 34 25 19M27 16 32 19 36 14 43 18M9 34 19 22M34 34 43 25 50 34"/><circle cx="10" cy="8" r="4" fill="#b35128" stroke="none"/></svg>Mr. Bear</a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button><ul id="menu" class="nav-links">
         <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="gallery.html">Locations</a></li>
-        <li><a href="shop.html">Gear Shop</a></li>
+        <li><a href="gallery.html">Trails</a></li>
+        <li><a href="index.html#bear">About</a></li><li><a href="shop.html">Gear Shop</a></li>
         <li><a href="https://www.tiktok.com/@itsmrbearr" target="_blank" class="btn-tiktok">TikTok ↗</a></li>
       </ul>
     </nav>
   </header>
 
-  <section class="hero">
-    <div class="hero-content">
-      <h1>Find Your Next Trail</h1>
-      <p>Hiking adventures, breathtaking locations and the gear that gets me there — straight from my TikTok to your next trip.</p>
-      <a href="gallery.html" class="btn btn-primary">Explore Locations</a>
-      <a href="shop.html" class="btn btn-outline">Shop My Gear</a>
-    </div>
-  </section>
+  <main>
+<section class="hero">
+ <div><h1>Hiking with<br><em>Mr. Bear</em></h1>
+ <a href="#trails" class="pill">Explore Trails <span>↓</span></a></div>
+ <a class="location" href="coast-to-coast.html"><svg width="18" height="20" viewBox="0 0 20 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 22Q2 13 2 9a8 8 0 1 1 16 0q0 4-8 13Z"/><circle cx="10" cy="9" r="3"/></svg> Coast to Coast, England ↗</a>
+</section><section id="trails"><div class="container"><div class="section-head"><h2>Hiking <em>trails</em></h2><a href="gallery.html">All trails ↗</a></div><div class="grid"><a class="card walk" href="coast-to-coast.html"><img src="images/coast/0.webp" alt="Panorama of green fells"><div class="card-body"><span class="card-tag">Northern England</span><h3>Coast to Coast</h3><p>From the Irish Sea to the North Sea, with three national parks in between.</p><strong>306 km · 13 days · Challenging</strong></div></a>
+<a class="card walk" href="norfolk-coast-path.html"><img src="images/norfolk/0.webp" alt="Beach beneath grassy cliffs"><div class="card-body"><span class="card-tag">East Anglia</span><h3>Norfolk Coast Path</h3><p>Salt marshes, small harbours and a long bend around the North Sea.</p><strong>137 km · 6–8 days · Moderate</strong></div></a>
+<a class="card walk" href="channel-islands.html"><img src="images/islands/0.webp" alt="Sunlight in a wooded lane"><div class="card-body"><span class="card-tag">Guernsey &amp; Jersey</span><h3>Channel Islands</h3><p>Wooded lanes, granite headlands and bays that change with the tide.</p><strong>Two islands · Two suggested walks</strong></div></a>
+</div></div></section><section id="bear">
+<div class="container field">
+ <div><h2>Hey, I’m <em>Mr. Bear.</em></h2>
+ <p>I film my hikes for <a href="https://www.tiktok.com/@itsmrbearr">@itsmrbearr</a> on TikTok. Here you can follow the route behind a clip, see where I pitched my tent and find out why I’m so particular about the length of a spork.</p>
+ <button class="pill" id="load" aria-expanded="false" aria-controls="clips">Recent TikToks <span>＋</span></button>
+ <a class="video" href="https://www.tiktok.com/@itsmrbearr/video/7667316069568105761" target="_blank" rel="noopener">Watch on TikTok ↗</a></div>
+ <a href="coast-to-coast.html" class="note"><img src="images/coast/1.webp" alt="Two hands holding pebbles"><h3>A pebble for the North Sea ↗</h3><p>Pick one up at St Bees. Carry it across England. Let it go at Robin Hood’s Bay.</p></a>
+ <a href="shop.html#kit-3" class="note"><img src="images/coast/12.webp" alt="A tent under the trees"><h3>Dinner at camp ↗</h3><p>I used to finish a meal with sauce on my knuckles. Then I switched to a longer spork.</p></a>
+</div>
+<div id="clips" hidden><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@itsmrbearr" data-unique-id="itsmrbearr" data-embed-type="creator" style="max-width:780px;min-width:288px"><section><a href="https://www.tiktok.com/@itsmrbearr">Open @itsmrbearr on TikTok ↗</a></section></blockquote></div>
+</section><section class="container picks"><div class="intro"><h2>Inside <em>my pack</em></h2><a href="shop.html">See all ten items →</a></div><div class="kit"><article class="item" id="kit-8">
+ <img src="images/kit/8.webp" alt="Osprey Kestrel 68 L">
+ <div><small>Carrying · Recommended</small><h2>Osprey Kestrel 68 L</h2><p>The U-shaped front zip lets me reach the bottom of the pack without emptying it onto wet grass.</p>
+ <a href="https://www.amazon.nl/-/en/Osprey-Mens-Kestrel-Backpack-Pack/dp/B0BKQJBXMC?th=1&amp;psc=1" target="_blank" rel="noopener">View options ↗</a> <a class="source" href="https://fun-sport-vision.com/osprey-kestrel-68-l-xl-bonsai-green-04602483.html" target="_blank" rel="noopener">Photo source</a></div>
+</article><article class="item" id="kit-5">
+ <img src="images/kit/5.webp" alt="BRS-3000T stove">
+ <div><small>Cooking · Recommended</small><h2>BRS-3000T stove</h2><p>This tiny burner fits inside my cooking pot alongside the gas canister.</p>
+ <a href="https://www.amazon.nl/-/en/BRS-Ultralight-Titanium-Portable-BRS-3000T/dp/B06XNLSNFR" target="_blank" rel="noopener">View options ↗</a> <a class="source" href="https://www.monrechaud.com/rechaud-a-gaz-ultraleger-titane-brs-3000t.html" target="_blank" rel="noopener">Photo source</a></div>
+</article></div></section>
 
-  <section>
-    <div class="container">
-      <div class="section-head">
-        <h2>Featured Locations</h2>
-        <p>A few of my favourite hikes so far. Every spot below has a full video on my TikTok.</p>
-      </div>
-      <div class="grid">
-        <a href="gallery.html" class="card">
-          <img src="images/alpine-lake.jpg" alt="Alpine lake surrounded by mountains">
-          <div class="card-body">
-            <span class="card-tag">Lake Hike</span>
-            <h3>Mirror Lake Loop</h3>
-            <p>An easy loop with the best water reflections I've ever filmed.</p>
-          </div>
-        </a>
-        <a href="gallery.html" class="card">
-          <img src="images/ridge-hike.jpg" alt="Hiker on a mountain ridge">
-          <div class="card-body">
-            <span class="card-tag">Ridge Trail</span>
-            <h3>High Ridge Traverse</h3>
-            <p>Exposed ridgeline with panoramic views the entire way.</p>
-          </div>
-        </a>
-        <a href="gallery.html" class="card">
-          <img src="images/forest-trail.jpg" alt="Sunlight falling through a forest">
-          <div class="card-body">
-            <span class="card-tag">Forest Walk</span>
-            <h3>Old Pine Forest</h3>
-            <p>Quiet forest paths, golden light and zero crowds.</p>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section style="background: var(--sand);">
-    <div class="container split">
-      <img src="images/hiker-summit.jpg" alt="Hiker standing on a summit">
-      <div>
-        <h2>Hey, I'm Mr. Bear 👋</h2>
-        <p>I hike, I film, and I share every trail on TikTok. This site is home base: the locations behind my videos and the gear I actually carry in my pack — no fluff, only stuff that survived the trail.</p>
-        <p>New videos every week. Follow along and never miss a trail.</p>
-        <a href="https://www.tiktok.com/@itsmrbearr" target="_blank" class="btn btn-primary">Follow on TikTok</a>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="container">
-      <div class="section-head">
-        <h2>Gear I Recommend</h2>
-        <p>Tested on real trails. These are the picks from my shop.</p>
-      </div>
-      <div class="grid">
-        <a href="shop.html" class="card product-card">
-          <img src="images/gear-backpack.jpg" alt="Green hiking backpack on rocks">
-          <div class="card-body">
-            <span class="card-tag">Backpacks</span>
-            <h3>Trekker 45L Backpack</h3>
-            <p class="price">€129 <small>· my everyday pack</small></p>
-          </div>
-        </a>
-        <a href="shop.html" class="card product-card">
-          <img src="images/gear-boots.jpg" alt="Brown leather hiking boots">
-          <div class="card-body">
-            <span class="card-tag">Footwear</span>
-            <h3>All-Terrain Boots</h3>
-            <p class="price">€159 <small>· 500+ km and counting</small></p>
-          </div>
-        </a>
-        <a href="shop.html" class="card product-card">
-          <img src="images/gear-tent.jpg" alt="Orange tent with a forest view">
-          <div class="card-body">
-            <span class="card-tag">Camping</span>
-            <h3>Ridgeline 2P Tent</h3>
-            <p class="price">€249 <small>· wild-camp approved</small></p>
-          </div>
-        </a>
-      </div>
-      <p style="text-align:center; margin-top:2.5rem;">
-        <a href="shop.html" class="btn btn-primary">View Full Shop</a>
-      </p>
-    </div>
-  </section>
-
-  <section class="cta-banner">
-    <h2>New trails every week</h2>
-    <p>Follow me on TikTok for hiking videos, trail tips and gear reviews.</p>
-    <a href="https://www.tiktok.com/@itsmrbearr" target="_blank" class="btn btn-primary">@itsmrbearr on TikTok</a>
-  </section>
-
-  <footer>
-    <div class="socials">
+  </main><footer>
+    <a class="logo" href="index.html"><svg width="48" height="32" viewBox="0 0 60 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M2 34 19 11 25 19 34 4 57 34ZM15 34 25 19M27 16 32 19 36 14 43 18M9 34 19 22M34 34 43 25 50 34"/><circle cx="10" cy="8" r="4" fill="#b35128" stroke="none"/></svg>Mr. Bear</a><div class="socials">
       <a href="https://www.tiktok.com/@itsmrbearr" target="_blank">TikTok</a>
-      <a href="gallery.html">Locations</a>
+      <a href="gallery.html">Trails</a>
       <a href="shop.html">Gear Shop</a>
     </div>
-    <p>© 2026 Trail &amp; Peak. Photos are placeholders (Unsplash) — replace with your own hiking shots.</p>
+    <p>© 2026 Mr. Bear</p>
   </footer>
 
   <script src="js/main.js" defer></script>
