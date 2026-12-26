@@ -35,7 +35,7 @@ header{position:relative;z-index:3}
 .walk{position:relative}
 .card-tag{position:absolute;top:16px;left:16px;background:var(--cream);padding:6px 15px;border-radius:40px;font-size:13px}
 .walk h3{margin:20px 0 10px}
-.walk h3:after{content:'↗';float:right;font:24px DM}
+.walk h3 .arrow{float:right;font-size:24px;margin-top:.25em}
 .walk p,.note p,.intro p,.item p{color:#485349}
 strong{font-weight:600;display:block;margin-top:12px;font-size:14px;color:var(--rust)}
 #bear,footer{background:#213d30;color:var(--cream)}
@@ -141,4 +141,14 @@ dialog img{width:auto;object-fit:contain}
  .field>div{padding:0}
  .video{margin-left:0}
  .section-head{flex-wrap:wrap}
+}
+
+.arrow{width:1em;height:1em;vertical-align:-.13em;flex:none}
+.isles article{display:flex;flex-direction:column}
+.isles article p{margin:18px 0 0}
+.isles article figure{margin:auto auto 0;padding-top:24px;width:100%}
+.isles .scrollmap img{height:auto;aspect-ratio:640/380}
+.isles figcaption{font-size:14px}
+@media(min-width:901px){
+ .isles h2{font-size:clamp(34px,3.8vw,60px)}
 }
